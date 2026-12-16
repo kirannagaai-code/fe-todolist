@@ -10,6 +10,7 @@ export const Avatar = React.forwardRef<
     ref={ref}
     className={cn('relative flex size-10 shrink-0 overflow-hidden rounded-pill', className)}
     data-slot="avatar"
+    data-testid="avatar"
     {...props}
   />
 ))
@@ -23,6 +24,7 @@ export const AvatarImage = React.forwardRef<
     ref={ref}
     className={cn('aspect-square size-full', className)}
     data-slot="avatar-image"
+    data-testid="avatar-image"
     {...props}
   />
 ))
@@ -39,6 +41,7 @@ export const AvatarFallback = React.forwardRef<
       className,
     )}
     data-slot="avatar-fallback"
+    data-testid="avatar-fallback"
     {...props}
   />
 ))
